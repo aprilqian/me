@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>张倩倩 | Qianqian Zhang - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'JetBrains Mono', monospace; }
+        .grid-bg {
+            background-image: radial-gradient(#334155 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        .glass-card {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(51, 65, 85, 0.5);
+        }
+        .tech-border {
+            position: relative;
+        }
+        .tech-border::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 10px; height: 10px;
+            border-top: 2px solid #6366f1; border-left: 2px solid #6366f1;
+        }
+    </style>
+</head>
+<body class="bg-[#0a0f1a] text-slate-300 grid-bg">
+
+    <nav class="fixed w-full z-50 px-6 py-4 flex justify-between items-center glass-card border-b border-slate-800">
+        <div class="text-indigo-400 font-bold tracking-tighter text-xl">ZHANG QIANQIAN</div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest">
+            <a href="#about" class="hover:text-indigo-400 transition">_ABOUT</a>
+            <a href="#experience" class="hover:text-indigo-400 transition">_EXPERIENCE</a>
+            <a href="#education" class="hover:text-indigo-400 transition">_EDUCATION</a>
+            <a href="#contact" class="hover:text-indigo-400 transition">_CONTACT</a>
+        </div>
+    </nav>
+
+    <section id="about" class="pt-32 pb-20 px-6 max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+        <div class="relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-cyan-500 rounded-full blur opacity-25 group-hover:opacity-50 transition"></div>
+            <img src="avatar.jpg" alt="张倩倩" class="relative w-48 h-48 md:w-64 md:h-64 rounded-full object-cover border-2 border-slate-700">
+        </div>
+        <div class="flex-1 space-y-4">
+            <h1 class="text-5xl md:text-7xl font-bold text-white tracking-tighter">张倩倩 <span class="text-indigo-500">.</span></h1>
+            <p class="text-xl text-slate-400 font-light">硬科技投资人 / 前城市规划师 / MIT / PKU / INTP-ish </p>
+            <div class="flex gap-4 pt-4">
+                <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded text-xs text-indigo-300">#科技×设计</span>
+                <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded text-xs text-indigo-300">#商业×投资</span>
+                <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded text-xs text-indigo-300">#系统设计&构建</span>
+            </div>
+            <p class="max-w-2xl leading-relaxed text-slate-400 pt-4">
+                从城市规划空间设计、经济学到商业模式研究、硬科技投资，一直在观察、拆解多层级多约束的复杂系统，探索并尝试构建足够理性能被执行的最优解系统场景。
+            </p>
+        </div>
+    </section>
+
+    <section class="py-10 bg-slate-900/50 border-y border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="text-center">
+                <div class="text-3xl font-bold text-white">15+</div>
+                <div class="text-xs text-slate-500 uppercase">参与交割项目</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-white">6</div>
+                <div class="text-xs text-slate-500 uppercase">Lead项目</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-white">400%+</div>
+                <div class="text-xs text-slate-500 uppercase">最高投资回报</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-white">0%</div>
+                <div class="text-xs text-slate-500 uppercase">风险项目率</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-4">
+            <i data-lucide="cpu" class="text-indigo-500"></i> 工作经历 _EXPERIENCE
+        </h2>
+        
+        <div class="space-y-12 border-l-2 border-slate-800 pl-8">
+
+            <div class="relative tech-border glass-card p-6 rounded-lg opacity-95 hover:opacity-100 transition">
+                <div class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-indigo-500 border-4 border-[#0a0f1a]"></div>
+                <div class="flex flex-col md:flex-row justify-between mb-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-indigo-400">招商局资本 China Merchants Capital</h3>
+                        <p class="text-slate-400">高级投资经理 Senior Investment Manager </p>
+                    </div>
+                    <span class="text-slate-500 text-sm">2019 - 至今</span>
+                </div>
+                <ul class="text-sm space-y-2 text-slate-400 list-disc list-inside">
+                    <li>负责硬科技-AI infra、AI硬件、消费电子、半导体、汽车等细分赛道 A 轮至 Pre-IPO 轮投资。</li>
+                    <li>投资项目：臻驱科技、合肥长鑫、哥瑞利、奉加科技、长电科技、汇成股份、天德钰、天科合达、是为电子、金力股份等。</li>
+                    <li>完全退出项目：长电科技、汇成股份、天德钰等。</li>
+                    <li>近期推进项目：某大厂拆分算力芯片DG、某具身智能公司TS、某AI眼镜公司ER、某量子计算项目等。</li>
+                </ul>
+            </div>
+
+            <div class="relative glass-card p-6 rounded-lg opacity-80 hover:opacity-100 transition">
+                <div class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-slate-700 border-4 border-[#0a0f1a]"></div>
+                <div class="flex flex-col md:flex-row justify-between mb-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-indigo-400">红土创新基金 (深创投) Shenzhen Capital Group-Mutual Fund</h3>
+                        <p class="text-slate-400">TMT行业研究员 Equity Research Analyst </p>
+                    </div>
+                    <span class="text-slate-500 text-sm">2017-2019</span>
+                </div>
+                <ul class="text-sm space-y-2 text-slate-400 list-disc list-inside">
+                    <li>覆盖消费电子、半导体、互联网赛道重点标的及行业研究。</li>
+                </ul>
+            </div>
+
+            <div class="relative glass-card p-6 rounded-lg opacity-80 hover:opacity-100 transition">
+                <div class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-slate-700 border-4 border-[#0a0f1a]"></div>
+                <div class="flex flex-col md:flex-row justify-between mb-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-indigo-400">深圳市城市规划设计研究院 Urban Planning & Design Institute of Shenzhen</h3>
+                        <p class="text-slate-400">城市规划师 urban planner </p>
+                    </div>
+                    <span class="text-slate-500 text-sm">2015 - 2016</span>
+                </div>
+                <ul class="text-sm space-y-2 text-slate-400 list-disc list-inside">
+                    <li>参与新加坡、埃塞、吉布提、江苏扬州、广东深圳等产业规划咨询项目；获最佳新员工奖。</li>
+                </ul>
+            </div>
+
+
+        </div>
+    </section>
+
+    <section id="education" class="py-24 bg-slate-900/30">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-4">
+                <i data-lucide="graduation-cap" class="text-indigo-500"></i> 教育背景 _EDUCATION
+            </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass-card p-8 rounded-tr-3xl border-r-2 border-indigo-500/30">
+                    <h3 class="text-lg font-bold text-white">麻省理工学院</h3>
+                    <h3 class="text-lg font-bold text-white">Massachusetts Institute of Technology</h3>
+                    <p class="text-indigo-400 text-sm mb-4 italic">Master of City Planning</p>
+                    <p class="text-sm text-slate-500">GPA 4.9/5.0 | 全额奖学金</p>
+                    <p class="text-xs mt-4 text-slate-400 leading-relaxed">获得 Lloyd&Nadine Rodwin Fund、Idea Global Challenge 创业竞赛基金。</p>
+                </div>
+                <div class="glass-card p-8 rounded-tr-3xl border-r-2 border-slate-700">
+                    <h3 class="text-lg font-bold text-white">北京大学 </h3>
+                    <h3 class="text-lg font-bold text-white">Peking University</h3>
+                    <p class="text-indigo-400 text-sm mb-4 italic">工学 & 经济学双学士</p>
+                    <p class="text-sm text-slate-500">工学 GPA 3.81 | 经济学 GPA 3.88</p>
+                    <p class="text-xs mt-4 text-slate-400">获北京大学优秀毕业生、国家奖学金。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="education" class="py-24 bg-slate-900/30">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-4">
+                <i data-lucide="graduation-cap" class="text-indigo-500"></i> 社会经历 _SOCIAL EXPERIENCE
+            </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass-card p-8 rounded-tr-3xl border-r-2 border-indigo-500/30">
+                    <h3 class="text-lg font-bold text-white">麻省理工学院深圳校友会 </h3>
+                    <h3 class="text-lg font-bold text-white">MIT Shenzhen Club </h3>
+                    <p class="text-indigo-400 text-sm mb-4 italic">Event Ambassador</p>
+                    <p class="text-xs mt-4 text-slate-400 leading-relaxed">自2016年即为创始团队核心成员参与活动组织、协助深圳校友会于2021年6月正式获得学校官方认可成立。</p>
+                </div>
+                <div class="glass-card p-8 rounded-tr-3xl border-r-2 border-slate-700">
+                    <h3 class="text-lg font-bold text-white">纽约市经济发展署 </h3>
+                    <h3 class="text-lg font-bold text-white">NYC Economic Development Corporation</h3>
+                    <p class="text-indigo-400 text-sm mb-4 italic">Spatial Data Analyst</p>
+                    <p class="text-xs mt-4 text-slate-400">搭建土地及房产查询数据库，被多部门使用并沿用。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="education" class="py-24 bg-slate-900/30">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-4">
+                <i data-lucide="graduation-cap" class="text-indigo-500"></i> 其他 _OTHERS
+            </h2>
+            <div class="mt-12 flex justify-center gap-6">
+                <div class="p-3 bg-slate-800 rounded-lg hover:bg-indigo-600 transition cursor-pointer">CFA</div>
+                <div class="p-3 bg-slate-800 rounded-lg hover:bg-indigo-600 transition cursor-pointer">深港澳金融科技师一级</div>
+                <div class="p-3 bg-slate-800 rounded-lg hover:bg-indigo-600 transition cursor-pointer">基金/证券从业资格证书</div>
+            </div>
+            <div class="mt-12 flex justify-center gap-6">
+                <div class="p-3 bg-slate-800 rounded-lg hover:bg-indigo-600 transition cursor-pointer">徒步</div>
+                <div class="p-3 bg-slate-800 rounded-lg hover:bg-indigo-600 transition cursor-pointer">攀岩</div>
+                <div class="p-3 bg-slate-800 rounded-lg hover:bg-indigo-600 transition cursor-pointer">绘画</div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="contact" class="py-24 px-6 max-w-5xl mx-auto text-center">
+        <div class="glass-card p-12 rounded-3xl border border-indigo-500/20">
+            <h2 class="text-3xl font-bold text-white mb-8 italic">Any Startup Ideas_</h2>
+            <h2 class="text-3xl font-bold text-white mb-8 italic">Let's Connect_</h2>
+            <div class="flex flex-wrap justify-center gap-8">
+                <a href="mailto:szqqzhang@gmail.com" class="flex items-center gap-2 hover:text-indigo-400 transition">
+                    <i data-lucide="mail" size="20"></i> szqqzhang@gmail.com
+                </a>
+                <a href="mailto:qqzhang@alum.mit.edu" class="flex items-center gap-2 hover:text-indigo-400 transition">
+                    <i data-lucide="external-link" size="20"></i> qqzhang@alum.mit.edu
+                </a>
+                <div class="flex items-center gap-2 text-slate-400">
+                    <i data-lucide="phone" size="20"></i> +86 136-130-55650
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-600 text-[10px] tracking-widest uppercase border-t border-slate-900">
+        Designed for Qianqian Zhang // Powered by Supabase & Tailwind // 2026
+    </footer>
+
+    <script>
+        // 初始化图标
+        lucide.createIcons();
+    </script>
+</body>
+</html>
